@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>My To-Do</title>
+</head>
+
+<body>
+    <div>
+        <h1>MY TO-DO LIST</h1>
+        <button id="add-btn">Add</button>
+    </div>
+    <dialog id="newtodo-modal">
+        <div>
+            <h3>NEW TODO</h3>
+            <button id="cancel">Cancel</button>
+
+
+            <form class="Modal">
+                <label id="task-list" placeholder="write task...">Task: </label>
+                <input type="text" id='task'>
+                <label id="task-list" placeholder="select category...">category: </label>
+                <select id='category' style='height: 30px'>
+                    <option value="sports">Sports</option>
+                    <option value="Education">Education</option>
+                    <option value="Recreation">Recreation</option>
+                    <option value="Others">Others</option>
+                </select>
+                <label id="task-list" placeholder="write task...">Completed: </label>
+                <input type="radio" name='completed' value='yes'> Yes
+                <input type="radio" name='completed' value="no"> No
+                <button id="submit-btn">Submit</button>
+                <button id="clear-btn">Clear</button>
+            </form>
+        </div>
+    </dialog>
+    <div>
+        <ul id="task-display"></ul>
+
+
+    </div>
+    <script src="testtodo.js"></script>
+</body>
+
+</html>
